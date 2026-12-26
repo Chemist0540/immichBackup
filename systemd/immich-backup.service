@@ -1,0 +1,7 @@
+[Unit]
+Description=Immich rclone encrypted backup
+After=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/immich-backup.sh
